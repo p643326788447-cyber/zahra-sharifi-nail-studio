@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /api/
+Sitemap: https://zahra-sharifi-nail-studio.black-maps-p643326788447.workers.dev/sitemap.xml

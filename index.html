@@ -1,66 +1,9 @@
-<!doctype html>
-<html lang="fa" dir="rtl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#21151d">
-  <meta name="description" content="صفحه معرفی خدمات ناخن زهرا شریفی، ناخن‌کار در تفت.">
-  <title>زهرا شریفی | ناخن‌کار تفت</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
-    :root{color-scheme:dark;--bg:#21151d;--panel:#30202b;--pink:#f1a9c5;--cream:#fff4f7;--muted:#cbb9c3}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 5%,#63364e 0,transparent 35%),var(--bg);color:var(--cream);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-    header{padding:22px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:800;font-size:1.1rem}.brand span{color:var(--pink)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}
-    .hero{min-height:570px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px;padding:55px 0 85px}
-    .eyebrow{display:inline-block;color:var(--pink);border:1px solid #a65c7e;border-radius:30px;padding:4px 15px;font-size:.85rem}
-    h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.35;margin:18px 0 10px}h1 em{font-style:normal;color:var(--pink)}.lead{color:var(--muted);max-width:560px;font-size:1.05rem}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 22px;border-radius:30px;background:var(--pink);color:#321b29;font-weight:700}.btn.secondary{background:transparent;border:1px solid #a65c7e;color:var(--cream)}
-    .art{min-height:390px;border-radius:48% 48% 25px 25px;background:linear-gradient(145deg,#f6c6d8,#a65c7e 55%,#543044);position:relative;display:grid;place-items:center;overflow:hidden;box-shadow:0 25px 80px #0005}
-    .art:before,.art:after{content:"";position:absolute;border:1px solid #fff8;border-radius:50%;width:270px;height:270px}.art:after{width:330px;height:330px}
-    .hand{font-size:9rem;filter:drop-shadow(0 15px 12px #51233b66);z-index:1}
-    section{padding:65px 0}.section-title{text-align:center;font-size:2rem;margin:0 0 8px}.sub{text-align:center;color:var(--muted);margin:0 0 30px}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#392634,#2a1c26);border:1px solid #70445c;border-radius:20px;padding:25px}.card .ico{font-size:2rem}.card h3{margin:8px 0}.card p{color:var(--muted);margin:0;font-size:.94rem}
-    .about{background:#2a1c26;border-block:1px solid #513044}.about-inner{max-width:760px;margin:auto;text-align:center}.about p{color:var(--muted)}
-    .contact{text-align:center}.contact-box{max-width:700px;margin:auto;padding:35px;border-radius:24px;background:linear-gradient(130deg,#593449,#352330);border:1px solid #88516b}.contact-box p{color:#ead6df}
-    footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #513044;font-size:.85rem}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:35px;gap:30px}.art{min-height:280px;grid-row:1}.hand{font-size:7rem}.cards{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.8rem}.brand{font-size:.95rem}}
-  </style>
-</head>
-<body>
-  <header class="wrap"><nav class="nav" aria-label="ناوبری اصلی">
-    <a class="brand" href="#">زهرا شریفی <span>✦</span></a>
-    <div class="navlinks"><a href="#services">خدمات</a><a href="#about">درباره من</a><a href="#contact">ارتباط</a></div>
-  </nav></header>
-  <main>
-    <div class="wrap hero">
-      <div>
-        <span class="eyebrow">زیبایی در جزئیات</span>
-        <h1>زهرا شریفی<br><em>ناخن‌کار تفت</em></h1>
-        <p class="lead">به صفحه معرفی خدمات ناخن زهرا شریفی خوش آمدید. اینجا می‌توانید با خدمات آشنا شوید و برای دریافت اطلاعات بیشتر و هماهنگی وقت اقدام کنید.</p>
-        <div class="actions"><a class="btn" href="#services">مشاهده خدمات</a><a class="btn secondary" href="#contact">راه‌های ارتباطی</a></div>
-      </div>
-      <div class="art" role="img" aria-label="تصویر تزئینی مرتبط با زیبایی ناخن"><div class="hand">💅</div></div>
-    </div>
-    <section id="services"><div class="wrap">
-      <h2 class="section-title">خدمات ناخن</h2><p class="sub">برای آشنایی با خدمات قابل ارائه</p>
-      <div class="cards">
-        <article class="card"><div class="ico">💗</div><h3>مانیکور</h3><p>رسیدگی و مرتب‌سازی ناخن‌ها و اطراف آن‌ها.</p></article>
-        <article class="card"><div class="ico">✨</div><h3>طراحی ناخن</h3><p>طرح‌های ساده و ظریف یا مدل‌های خاص، متناسب با سلیقه شما.</p></article>
-        <article class="card"><div class="ico">🌸</div><h3>کاشت و ترمیم</h3><p>اطلاعات و هماهنگی خدمات کاشت و ترمیم از طریق راه‌های ارتباطی.</p></article>
-      </div>
-    </div></section>
-    <section class="about" id="about"><div class="wrap about-inner">
-      <h2 class="section-title">درباره زهرا شریفی</h2>
-      <p>این صفحه برای معرفی خدمات ناخن در شهر تفت طراحی شده است. نمونه‌کارها، جزئیات خدمات و اطلاعات رزرو می‌توانند در این بخش به‌مرور اضافه شوند.</p>
-    </div></section>
-    <section class="contact" id="contact"><div class="wrap contact-box">
-      <h2 class="section-title">برای هماهنگی وقت</h2>
-      <p>شماره تماس، آیدی اینستاگرام یا راه ارتباطی دلخواه را می‌توانیم اینجا قرار دهیم.</p>
-      <span class="eyebrow">زهرا شریفی | ناخن‌کار تفت</span>
-    </div></section>
-  </main>
-  <footer>© <span id="year"></span> زهرا شریفی | ناخن‌کار تفت</footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
-</body>
-</html>
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081d3b"><title>زهرا شریفی | ناخن‌کار تفت</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="wrap nav"><a class="brand" href="/">Z ✦ <b>زهرا شریفی</b></a><button id="menu">☰</button><nav id="links"><a href="#services">خدمات و قیمت</a><a href="#works">نمونه‌کارها</a><a href="#about">درباره من</a><a href="#contact">تماس</a><a class="pill" href="/reserve">رزرو وقت</a></nav></div></header>
+<section class="hero"><div class="wrap heroGrid"><div><small>✦ NAIL ARTIST · TAFT</small><h1>زیبایی از نوک<br><em>انگشتان شما</em></h1><p id="heroAbout">خدمات تخصصی ناخن در تفت؛ با ظرافت، سلیقه و توجه به جزئیات.</p><a class="btn" href="/reserve">رزرو وقت و مشاوره ←</a><a class="btn light" href="#works">دیدن نمونه‌کارها</a></div><div class="heroArt"><div class="monogram">Z<span>✦</span></div><b>BEAUTY IN DETAILS</b></div></div></section>
+<div class="wrap" id="notice"></div><section class="section wrap" id="services"><div class="head"><div><small>SERVICES & PRICE</small><h2>خدمات و <em>تعرفه‌ها</em></h2></div><p>قیمت‌ها و توضیحات خدمات را مشاهده کن.</p></div><div id="serviceList" class="cards"></div></section>
+<section class="section pale" id="works"><div class="wrap"><div class="head"><div><small>PORTFOLIO</small><h2>نمونه‌کارهای <em>من</em></h2></div><p>مدل مورد علاقه‌ات را پیدا کن.</p></div><div id="workList" class="cards"></div></div></section>
+<section class="section wrap about" id="about"><div class="seal">Z ✦</div><div><small>ABOUT ME</small><h2>زهرا شریفی <em>ناخن‌کار تفت</em></h2><p id="aboutText">با عشق به زیبایی و جزئیات، در کنار شما هستم.</p></div></section>
+<section class="section wrap"><div class="head"><div><small>YOUR WORDS</small><h2>دیدگاه <em>شما</em></h2></div><p>نظرت را با ما به اشتراک بگذار.</p></div><div class="two"><form id="commentForm" class="panel"><h3>ثبت نظر</h3><label>نام<input name="name" required maxlength="60"></label><label>نظر<textarea name="message" required maxlength="600"></textarea></label><button class="btn">ارسال نظر</button><p id="commentMsg"></p></form><div id="comments" class="stack"></div></div></section>
+<section class="contact" id="contact"><div class="wrap two"><div><small>CONTACT & LOCATION</small><h2>برای نوبت بعدی<br><em>در تماس باش</em></h2><p>برای پرسش یا هماهنگی وقت پیام بفرست.</p></div><div class="stack panel"><p>☎ شماره تماس: <b id="phone">ثبت نشده</b></p><p>⌖ آدرس سالن: <b id="address">ثبت نشده</b></p><p>◎ اینستاگرام: <b id="instagram">ثبت نشده</b></p><a class="btn" href="/reserve">صفحه رزرو وقت ←</a></div></div></section>
+<footer>© <span id="year"></span> زهرا شریفی | ناخن‌کار تفت</footer><script src="/app.js" defer></script></body></html>
